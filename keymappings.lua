@@ -49,6 +49,8 @@ vim.keymap.set("n", "<leader>i", ":IronRepl<CR>")
 vim.keymap.set("n", "<leader>I", ":IronRestart<CR>")
 vim.keymap.set("n", "<leader>if", ":IronFocus<CR>")
 
+vim.keymap.set("n", "<leader>l", ":AerialToggle<CR>")
+
 -- LSP keymappings
 vim.keymap.set("n", "gd", vim.lsp.buf.definition)
 vim.keymap.set("n", "gD", require("utils").open_split_buffer_goto_definition)

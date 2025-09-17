@@ -1,4 +1,3 @@
-
 return {
   -- {
   --   "dracula/vim",
@@ -9,7 +8,7 @@ return {
   --     vim.cmd([[colorscheme dracula]])
   --   end,
   -- },
-  { 
+  {
     "blazkowolf/gruber-darker.nvim",
     lazy = false,    -- make sure we load this during startup if it is your main colorscheme
     priority = 1000, -- make sure to load this before all the other start plugins
@@ -30,7 +29,7 @@ return {
     "stevearc/oil.nvim",
     config = function()
       require("oil").setup({
-        columns = {"size"},
+        columns = { "size" },
         watch_for_changes = true,
         view_options = {
           show_hidden = true,
@@ -97,5 +96,29 @@ return {
       vim.g.mkdp_filetypes = { "markdown" }
     end,
     ft = { "markdown" },
+  },
+  {
+    "j-hui/fidget.nvim",
+    opts = {
+      -- options
+    }
+  },
+  {
+    'stevearc/aerial.nvim',
+    opts = {},
+    -- Optional dependencies
+    dependencies = {
+      "nvim-treesitter/nvim-treesitter",
+      "nvim-tree/nvim-web-devicons"
+    },
+    config = function()
+      require('aerial').setup({
+        layout = {
+          min_width = 40,
+          max_width = 30,
+          default_direction = "prefer_left",
+        },
+      })
+    end,
   },
 }
