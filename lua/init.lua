@@ -1,8 +1,4 @@
-
 require("settings")
-
-require("config.lazy")
-
 require("keymappings")
-
+require("config.lazy")
 require("statusline").setup()

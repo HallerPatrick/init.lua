@@ -91,3 +91,10 @@ vim.keymap.set('n', '<leader>da', ":RunScriptWithArgs ")
 vim.api.nvim_create_user_command("Format", function()
   require("conform").format({ formatters = { "ruff_format" } })
 end, { desc = "Format current buffer with Ruff" })
+
+vim.lsp.config("ty", {
+  settings = {
+    ty = {}
+  }
+})
+vim.lsp.enable("ty")
